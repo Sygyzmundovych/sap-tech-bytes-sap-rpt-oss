@@ -1,6 +1,6 @@
-# SAP Tech Bytes - 2026-02-18
+# Samples with SAP RPT OSS
 
-The related blog posts are work-in-progress. Please contact https://profile.sap.com/u/Vitaliy-R if you have any questions.
+Used in the session "Tabular AI: In-Context Learning for Structured Business Data" at https://ml.dssconf.pl/. Contact https://profile.sap.com/u/Vitaliy-R if you have any questions.
 
 Prerequisites
 * Access to [SAP-RPT-1 Playground](https://rpt.cloud.sap/dashboard) and [SAP-RPT-1 OSS model](https://huggingface.co/SAP/sap-rpt-1-oss)
@@ -15,7 +15,3 @@ or simply
 pip install --require-venv -r requirements.txt
 ```
 ...but then you need to update the version of the CPU-only `torch` manually.
-
----
-
-[More info about this repository](https://github.com/SAP-samples/sap-tech-bytes)
